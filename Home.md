@@ -1,3 +1,5 @@
+![banner](assets/keyshots_wiki_banner.svg)
+
 Welcome to the obsidian-keyshots wiki!
 
 This wiki will be mainly developed to describe actions, their hotkey/s and how they behave, together with additional features.
