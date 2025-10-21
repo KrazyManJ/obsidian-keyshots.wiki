@@ -1,4 +1,4 @@
-![banner](assets/keyshots_wiki_banner.svg)
+<img src="assets/keyshots_wiki_banner.svg" width="400px">
 
 Welcome to the obsidian-keyshots wiki!
 
