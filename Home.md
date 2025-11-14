@@ -10,7 +10,7 @@ This wiki will be mainly developed to describe actions, their hotkey/s and how t
 # What is Keyshots?
 
 Is an Obsidian plugin, that adds actions from IDEs (Integrated Development Environments) like Visual Studio Code, or JetBrains Family.
-It supercharges your note-taking workflow with developer-grade shortcuts — move lines, duplicate selections, format text, and more — making writing as fast and fluid as coding.
+It supercharges your note-taking workflow with developer-grade shortcuts - move lines, duplicate selections, format text, and more - making writing as fast and fluid as coding.
 It allows to select a Preset of an IDE that you use to assign shortcuts according to what you use for developing things.
 
 If you are not a developer, do not worry. I prepared Keyshots preset to start with.
@@ -42,4 +42,4 @@ If you encounter any problem/bug during usage, please submit an issue [here](htt
 
 # Contributing
 
-To contribute, read [CONTRIBUTING.md](https://github.com/KrazyManJ/obsidian-keyshots?tab=contributing-ov-file) file before contributing to familiarize with how to contribute to this project.
+To contribute, read [CONTRIBUTING.md](https://github.com/KrazyManJ/obsidian-keyshots?tab=contributing-ov-file#contributing-to-keyshots) file before contributing to familiarize with how to contribute to this project.
